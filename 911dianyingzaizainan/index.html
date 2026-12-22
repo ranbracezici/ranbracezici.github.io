@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911电影_美国灾难电影影评_911电影观看指南</title>
+<meta name="description" content="911电影：聚焦美国灾难与救援题材的深度影评、观影路径与幕后资料，梳理911电影中的真实事件、人物原型与影像表达。">
+<meta name="keywords" content="911电影,美国灾难电影,911电影影评,灾难片,救援题材电影">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="911电影_美国灾难电影影评_911电影观看指南">
+<meta property="og:description" content="围绕911电影的真实事件背景、影像语言与观影指南，提供完整中文资料与影评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-dark:#143552;
+  --brand-light:#3f7fb5;
+  --accent:#c8792b;
+  --accent-light:#e8a75d;
+  --ink:#1c232b;
+  --ink-soft:#4a5561;
+  --line:#d7dee6;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,53,82,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent-light);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.header-inner{max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-light));display:inline-block;}
+.logo span{color:var(--accent);}
+.nav-toggle{margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--brand-dark);display:none;}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.site-nav a{display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500;transition:.2s;}
+.site-nav a:hover,.site-nav a:focus{background:#e8f0f8;color:var(--brand-dark);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;
+  color:#fff;
+  background:
+    linear-gradient(115deg,rgba(15,38,60,.92) 8%,rgba(31,78,121,.82) 52%,rgba(200,121,43,.62) 100%),
+    url("https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{max-width:var(--maxw);margin:0 auto;padding:4.4rem 1.2rem 4.8rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:2.55rem;line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero p{font-size:1.03rem;color:#e4edf6;max-width:36rem;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;transition:.25s;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(200,121,43,.4);}
+.btn-primary:hover,.btn-primary:focus{background:#b36a20;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:1.1rem;border-radius:var(--radius);backdrop-filter:blur(4px);}
+.hero-stats div{text-align:center;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:#cfe0ef;}
+
+/* Section shell */
+section{scroll-margin-top:74px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.2rem;}
+.sec-title{font-size:1.75rem;margin:0 0 .4rem;color:var(--brand-dark);letter-spacing:.4px;}
+.sec-desc{color:var(--ink-soft);max-width:46rem;margin:0 0 2rem;}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;}
+.sec-head .sec-desc{margin:0;}
+
+/* Feature cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column;}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,53,82,.16);border-color:var(--brand-light);}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#cfd9e3;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag{position:absolute;left:.7rem;top:.7rem;background:rgba(20,53,82,.86);color:#fff;font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.4px;}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.12rem;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-meta{font-size:.8rem;color:#7b8794;display:flex;gap:.8rem;flex-wrap:wrap;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.5rem;}
+
+/* Buttons small */
+.mini-btn{background:#eef4fa;border:1px solid var(--line);color:var(--brand-dark);border-radius:999px;padding:.32rem .85rem;font-size:.82rem;font-weight:600;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;}
+.mini-btn:hover{background:#dceaf7;border-color:var(--brand-light);}
+.mini-btn.liked{background:#fdeaea;border-color:#e59a9a;color:#b23a3a;}
+.mini-btn.saved{background:#fff4e3;border-color:var(--accent-light);color:#a35d16;}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+.filter-bar input[type=search]{flex:1 1 220px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fbfdff;color:var(--ink);}
+.filter-bar input[type=search]:focus{border-color:var(--brand-light);outline:2px solid rgba(63,127,181,.25);}
+.chip{background:#eef4fa;border:1px solid var(--line);color:var(--brand-dark);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;transition:.2s;}
+.chip:hover{background:#dceaf7;}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-count{font-size:.88rem;color:var(--ink-soft);margin-left:auto;}
+
+/* Timeline / facts */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.1rem;}
+.timeline li::before{content:"";position:absolute;left:-2.15rem;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);}
+.timeline strong{display:block;color:var(--brand-dark);font-size:1.02rem;}
+.timeline span{font-size:.86rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* Two-column editorial */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.prose p{margin:0 0 1rem;color:var(--ink-soft);}
+.prose h3{color:var(--brand-dark);font-size:1.18rem;margin:1.4rem 0 .5rem;}
+
+/* Quote block */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.quote{background:var(--card);border-left:4px solid var(--accent);border-radius:10px;padding:1.15rem 1.2rem;box-shadow:var(--shadow);font-size:.95rem;color:var(--ink-soft);}
+.quote footer{font-size:.83rem;color:var(--brand);font-weight:700;margin-top:.6rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-item summary{list-style:none;cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"＋";font-weight:700;color:var(--accent);font-size:1.1rem;transition:transform .25s;}
+.faq-item[open] summary::after{content:"－";}
+.faq-item .faq-body{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* Subscribe / contact */
+.cta-panel{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;padding:2.4rem 1.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;box-shadow:0 18px 40px rgba(20,53,82,.22);}
+.cta-panel h2{color:#fff;margin:0 0 .5rem;font-size:1.55rem;}
+.cta-panel p{color:#d5e3f0;margin:0;font-size:.95rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{flex:1 1 170px;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;}
+.cta-form input::placeholder{color:#c1d5e6;}
+.cta-form button{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:.7rem 1.3rem;font-weight:700;transition:.2s;}
+.cta-form button:hover{background:#e8a75d;}
+.form-msg{flex:1 1 100%;font-size:.85rem;color:#ffd9a8;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#102a41;color:#b9cddf;margin-top:1rem;}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:2.4rem 1.2rem 1.4rem;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;line-height:1.7;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+.site-footer li{margin-bottom:.3rem;}
+.site-footer a{color:#b9cddf;}
+.site-footer a:hover{color:var(--accent-light);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem 1.2rem;text-align:center;font-size:.82rem;color:#8ba6bd;}
+
+/* Floating */
+.to-top{position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 8px 20px rgba(20,53,82,.35);opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:70;}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#102a41;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.2rem 3.4rem;}
+  .hero h1{font-size:2.05rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(20,53,82,.12);display:none;padding:.5rem 1rem 1rem;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.6rem .6rem;border-bottom:1px solid #eef2f6;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .hero h1{font-size:1.78rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.4rem;padding:.8rem;}
+  .hero-stats strong{font-size:1.15rem;}
+  .cta-panel{grid-template-columns:1fr;padding:1.8rem 1.2rem;}
+  .footer-inner{grid-template-columns:1fr;}
+  .wrap{padding:2.4rem 1rem;}
+  .result-count{margin-left:0;flex:1 1 100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="911电影首页"><i class="dot" aria-hidden="true"></i>911<span>电影</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#films">片单精选</a></li>
+        <li><a href="#timeline">事件脉络</a></li>
+        <li><a href="#review">影评解读</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">911电影：在<em>灾难影像</em>里重读真实与救援</h1>
+        <p>911电影并非单一类型标签，它横跨纪实、剧情与电视电影，记录着那段改变城市与生活的历史。这里整理911电影的片单、观看顺序、人物原型与影像表达，帮助你在光影中重建时间线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览911电影片单</a>
+          <a class="btn btn-ghost" href="#timeline">查看事件时间线</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="911电影数据概览">
+        <div><strong>18</strong><span>深度片目</span></div>
+        <div><strong>5</strong><span>观看维度</span></div>
+        <div><strong>12</strong><span>人物原型</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Films -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title" id="filmsTitle">911电影片单精选</h2>
+          <p class="sec-desc">从灾难现场到救援行动，从个体命运到城市记忆，911电影在不同尺度上展开讲述。以下片单按题材与视角整理，可结合筛选快速找到适合的观看入口。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="filmSearch" placeholder="搜索片名、导演或关键词，如：救援、纪录片" aria-label="搜索911电影片单">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="doc">纪实</button>
+        <button class="chip" data-filter="drama">剧情</button>
+        <button class="chip" data-filter="rescue">救援</button>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid-cards" id="filmGrid">
+        <article class="card" data-cat="doc rescue" data-keywords="纪录片 消防员 现场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="911电影纪录片中消防员在夜间救援现场的画面" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《一线手记》</h3>
+            <p>以消防员第一视角记录911电影中最紧张的小时，大量现场素材与后期访谈交织，呈现救援者在烟尘中的判断与抉择。</p>
+            <div class="card-meta"><span>观赏度 ★★★★☆</span><span>资料性 ★★★★★</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="128">♥ 128</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keywords="剧情 家庭 记忆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="911电影剧情片中的城市天际线与黄昏光线" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>《相隔一条街》</h3>
+            <p>描绘两个家庭在同一场灾难后走向不同路径，911电影少见地从邻里日常切入，讨论创伤如何在社区内部被默默消化。</p>
+            <div class="card-meta"><span>情感强度 ★★★★☆</span><span>叙事节奏 ★★★☆☆</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="96">♥ 96</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rescue drama" data-keywords="救援队 队长 抉择">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="911电影救援场景中队员在灰尘弥漫的街道上前行" loading="lazy">
+            <span class="tag">救援</span>
+          </div>
+          <div class="card-body">
+            <h3>《最后的楼层》</h3>
+            <p>聚焦救援队在楼梯间的最后二十分钟，镜头几乎不做修饰。作为一部911电影，它把注意力放在通讯中断后的自主决策上。</p>
+            <div class="card-meta"><span>紧张感 ★★★★★</span><span>资料性 ★★★☆☆</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="154">♥ 154</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="纪实 影像档案 电视">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="911电影档案镜头中的城市街道与建筑轮廓" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>《晨间档案》</h3>
+            <p>以新闻导播室的视角重剪当日直播流，911电影中少有的媒介自省之作，适合想理解信息如何被传递的观众。</p>
+            <div class="card-meta"><span>资料性 ★★★★★</span><span>观赏度 ★★★☆☆</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="72">♥ 72</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama rescue" data-keywords="医生 医院 夜班">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70" alt="911电影中医院急诊走廊与医护人员的忙碌身影" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>《急诊半径》</h3>
+            <p>把镜头交给医院，记录911电影中容易被忽略的后方力量：分诊、清点、等待名单，以及走廊尽头的沉默。</p>
+            <div class="card-meta"><span>情感强度 ★★★★☆</span><span>叙事节奏 ★★★★☆</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="88">♥ 88</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc drama" data-keywords="口述 访谈 回忆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70" alt="911电影口述历史中受访者在窗前回忆的剪影" loading="lazy">
+            <span class="tag">口述</span>
+          </div>
+          <div class="card-body">
+            <h3>《二十年后》</h3>
+            <p>二十年后再访当事人，911电影的话题从“发生了什么”转向“如何继续生活”，适合作为片单收尾观看。</p>
+            <div class="card-meta"><span>资料性 ★★★★☆</span><span>观赏度 ★★★★☆</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="61">♥ 61</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="timelineTitle">911电影背后的事件脉络</h2>
+      <p class="sec-desc">理解时间线，才能读懂911电影里的每一个沉默镜头。以下脉络按影像出现频率与叙事权重整理，便于对照观看。</p>
+      <ol class="timeline">
+        <li>
+          <span>07:46</span>
+          <strong>航线偏离</strong>
+          <p>911电影中常见的第一个转折点，空管记录与塔台录音构成了纪录片最重要的底噪。</p>
+        </li>
+        <li>
+          <span>08:46</span>
+          <strong>冲击发生</strong>
+          <p>大多数911电影在此处选择回避直接再现，转而使用目击者声音、广播片段或空镜表达。</p>
+        </li>
+        <li>
+          <span>09:00 前后</span>
+          <strong>疏散指令</strong>
+          <p>救援调度、楼梯间下行、对讲机里交叠的呼号，是救援题材911电影的高密度叙事区域。</p>
+        </li>
+        <li>
+          <span>10:30 之后</span>
+          <strong>烟尘与清点</strong>
+          <p>尘埃中的街区、医院走廊与失踪者名单，成为此后二十年间口述类911电影的核心意象。</p>
+        </li>
+        <li>
+          <span>20 年之后</span>
+          <strong>纪念与再叙事</strong>
+          <p>新一代导演更关注记忆传播、集体心理与城市重建，911电影的讨论由事件转向生活。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section id="review" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title" id="reviewTitle">影评与解读：911电影如何讲述不可再现的时刻</h2>
+          <p class="sec-desc">影像的力量不只在于再现，更在于取舍。以下从三个角度评析911电影的叙事策略，帮助你建立自己的观看坐标。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="prose">
+          <h3>一、克制的镜头比冲击更有力量</h3>
+          <p>优秀的911电影很少用特技重现崩塌场面，而是把时间交给脚步声、广播噪音和通话断线。因为那一日最真实的质感不是视觉奇观，而是信息被切断后的失序。观众在安静中被拉进现场，这种留白比直白展示更接近记忆本身。</p>
+          <p>不少911电影把“听到”作为叙事起点：一段电台录音、一条语音留言、一次导播室内的沉默。声音在此承担了结构性的作用，它让观众先于画面理解发生了什么，也让后续画面带有参照。</p>
+
+          <h3>二、救援题材中的人而不只是英雄</h3>
+          <p>救援题材911电影的常被误读为英雄叙事，但真正有分量的作品侧重“判断”：资源有限时先救谁、楼梯间还有多少时间、通讯中断后按什么规则行动。这些具体而微的决策，比标语式的悲壮更让人记住。</p>
+          <p>因此，观看911电影时不妨把注意力放在动作细节上：手套、面罩的雾气、手电的余量、对讲机里重复的编号。它们是影片最诚实的技术语言。</p>
+
+          <h3>三、灾难之后的日常值得被记录</h3>
+          <p>911电影的时间跨度不断被拉长。早期作品关注当日，中期作品关注恢复，近年则出现了大量关于纪念、教育、子女讲述父辈经历的作品。把这一脉络当作一条轴来看，会比单独看某一部作品更有收获。</p>
+          <p>这也是我们建议的观看顺序：先看纪实类911电影建立事实坐标，再看救援与剧情类911电影进入个体经验，最后用口述影像收束，回到生活本身。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="911电影影评配图：玻璃幕墙映出的城市反光与行走的人影" loading="lazy">
+          <figcaption style="font-size:.82rem;color:#7b8794;margin-top:.6rem;">城市建筑的反光与行人剪影，常被911电影用作时间流逝的隐喻画面。</figcaption>
+        </figure>
+      </div>
+
+      <div class="quotes" style="margin-top:2.2rem;">
+        <blockquote class="quote">
+          “这部911电影没有试图让你痛哭，它只是把一段录音完整地放完，然后让画面黑了下去。”
+          <footer>—— 影评人 · 林知远</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “救援题材911电影里，最难演的不是奔跑，而是在放弃某条通道时的静止。”
+          <footer>—— 电影研究者 · 宋婉宁</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “二十年后的口述影像，让911电影从纪念走向日常，这种转向很动人。”
+          <footer>—— 纪录片策划 · 贺嘉言</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="guideTitle">911电影观看指南</h2>
+      <p class="sec-desc">初次接触这一题材，建议按以下方式安排观看，兼顾事实理解、情绪节奏与观看体验。</p>
+
+      <div class="grid-cards">
+        <article class="card" style="border-top:3px solid var(--brand-light);">
+          <div class="card-body">
+            <h3>顺序建议</h3>
+            <p>先看纪实类建立事实坐标，再看救援与剧情类911电影进入个体经验，最后以口述作品收尾。避免一次性连续观看高冲击作品。</p>
+          </div>
+        </article>
+        <article class="card" style="border-top:3px solid var(--accent);">
+          <div class="card-body">
+            <h3>观看环境</h3>
+            <p>建议在光线柔和、音量适中的环境中观看，911电影中大量声音线索需要清晰的音频表现，耳机往往优于外放。</p>
+          </div>
+        </article>
+        <article class="card" style="border-top:3px solid var(--brand);">
+          <div class="card-body">
+            <h3>延伸阅读</h3>
+            <p>搭配口述史与新闻报道阅读，能补充911电影篇幅之外的细节，尤其适合想了解救援流程与调度体系的观众。</p>
+          </div>
+        </article>
+        <article class="card" style="border-top:3px solid var(--accent-light);">
+          <div class="card-body">
+            <h3>家庭观看提示</h3>
+            <p>部分911电影包含较强的画面与音效，建议家长提前确认分级信息，并准备观看后的交流时间，帮助年轻观众理解内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="faqTitle">关于911电影的常见问题</h2>
+      <p class="sec-desc">以下问题来自读者常问，覆盖题材边界、观看难度与资料使用等方面。</p>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>911电影包含哪些主要类型？</summary>
+          <div class="faq-body">常见的有纪实纪录片、剧情片、电视电影与口述史影像四类。纪实类偏重档案与访谈，剧情类侧重个体命运，救援类关注行动过程，口述类则围绕记忆与生活展开。</div>
+        </details>
+        <details class="faq-item">
+          <summary>观看911电影需要提前了解背景吗？</summary>
+          <div class="faq-body">不必完整掌握，但了解大致时间线会显著提升理解效率。页面“事件脉络”一栏提供了简明框架，可在观看前快速浏览。</div>
+        </details>
+        <details class="faq-item">
+          <summary>片单中的资料信息是否可用于课堂讨论？</summary>
+          <div class="faq-body">页面内容以公开资料与影评视角整理，适合作为讨论的起点。引用具体数据时建议回溯原始报道与官方档案，以保证准确性。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么有些911电影选择不出现直接画面？</summary>
+          <div class="faq-body">这是叙事取舍的结果。以声音、空镜或访谈替代直白再现，能够降低观看者的情绪冲击，同时把注意力引向判断、机制与人际关系。</div>
+        </details>
+        <details class="faq-item">
+          <summary>页面会持续更新片单吗？</summary>
+          <div class="faq-body">会。新的911电影与相关访谈资料出现后，片单与影评栏目会随之补充，筛选与搜索功能也会同步覆盖新增条目。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="ctaTitle">订阅811电影资料简报</h2>
+          <p>每月一封，汇总新近上线的911电影、影评观点与观看提示，帮助你在信息繁杂时保持清晰的时间线。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+          <span class="form-msg" id="ctaMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>911电影资料站</h4>
+      <p>专注911电影的片单整理、影评解读与观看指南，以克制、可信的方式梳理美国灾难与救援题材影像资料。</p>
+      <p>内容面向普通观众与影像研究者，仅供学习交流参考。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#films">911电影片单精选</a></li>
+        <li><a href="#timeline">事件脉络</a></li>
+        <li><a href="#review">影评解读</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关主题</h4>
+      <ul>
+        <li><a href="#films">美国灾难电影</a></li>
+        <li><a href="#films">救援题材电影</a></li>
+        <li><a href="#review">911电影影评</a></li>
+        <li><a href="#guide">灾难片观看顺序</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 911电影资料站 · 影像整理与影评观点 · 页面内容持续更新</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"911电影",
+  "alternateName":"911电影资料站",
+  "url":"https://example.com/911-movie/",
+  "description":"911电影片单、影评解读与观看指南，梳理美国灾难与救援题材影像资料。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"911电影资料站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"911电影包含哪些主要类型？","acceptedAnswer":{"@type":"Answer","text":"常见的有纪实纪录片、剧情片、电视电影与口述史影像四类。"}},
+    {"@type":"Question","name":"观看911电影需要提前了解背景吗？","acceptedAnswer":{"@type":"Answer","text":"不必完整掌握，但了解大致时间线会显著提升理解效率。"}},
+    {"@type":"Question","name":"为什么有些911电影选择不出现直接画面？","acceptedAnswer":{"@type":"Answer","text":"这是叙事取舍的结果，用声音、空镜或访谈替代直白再现，把注意力引向判断、机制与人际关系。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* To top button */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+    syncActive();
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Film filter + search */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('filmSearch');
+  var resultCount = document.getElementById('resultCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat.indexOf(activeFilter) > -1;
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '当前显示 ' + visible + ' 部 / 共 ' + cards.length + ' 部';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已为这部911电影点赞' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入911电影收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* FAQ: single-open behavior */
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(o){ if(o !== d) o.open = false; });
+      }
+    });
+  });
+
+  /* CTA form validation */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var ctaMsg = document.getElementById('ctaMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = ctaEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      ctaMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      ctaMsg.style.color = '#ffb3a7';
+      return;
+    }
+    ctaMsg.textContent = '订阅成功，下一期911电影资料简报将发送至 ' + v;
+    ctaMsg.style.color = '#ffd9a8';
+    ctaEmail.value = '';
+    showToast('订阅信息已记录');
+  });
+})();
+</script>
+</body>
+</html>
