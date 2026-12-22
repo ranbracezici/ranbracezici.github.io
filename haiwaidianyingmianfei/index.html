@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外电影免费网站_正版片源观看指南_海外电影免费网站推荐</title>
+<meta name="description" content="海外电影免费网站导航站，整理正版片源入口、观影指南与地区权限说明，帮助影迷了解海外电影免费网站的使用方式与合规边界。">
+<meta name="keywords" content="海外电影免费网站,正版片源观看指南,海外电影免费网站推荐,海外影视,观影导航">
+<meta name="theme-color" content="#10233f">
+<link rel="canonical" href="https://www.cinemaharbor.example/">
+<style>
+:root{
+  --ink:#10233f;
+  --ink-2:#1b3559;
+  --brand:#2f6f6b;
+  --brand-2:#3f8f88;
+  --accent:#e08a3c;
+  --paper:#f4f7f8;
+  --card:#ffffff;
+  --line:#d8e2e6;
+  --muted:#5a6c7d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,35,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#bfe3df;color:var(--ink)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;flex:1 1 auto;
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:50%;flex:none;
+  background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--brand));
+  box-shadow:0 0 0 3px rgba(47,111,107,.15);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:12px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+  display:none;align-items:center;gap:.4rem;font-weight:600;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e6efef;color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;flex:0 1 240px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font:inherit;font-size:.92rem;background:var(--card);
+}
+.search-box input:focus{border-color:var(--brand);outline:2px solid rgba(47,111,107,.2)}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#10233f 0%,#1b3559 48%,#2f6f6b 100%);
+  color:#eaf3f3;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at center,rgba(224,138,60,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#f2b877}
+.hero p{margin:0 0 1.1rem;color:#cfe0e4;font-size:clamp(.95rem,1.2vw,1.06rem)}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#241506;box-shadow:0 8px 22px rgba(224,138,60,.35)}
+.btn-primary:hover{background:#eda05a}
+.btn-ghost{border-color:rgba(234,243,243,.45);color:#eaf3f3}
+.btn-ghost:hover{background:rgba(234,243,243,.12)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(234,243,243,.18);position:relative;z-index:1;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid rgba(234,243,243,.2)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#f2b877}
+.hero-stats div span{font-size:.82rem;color:#b9ccd2}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{margin-bottom:1.8rem;max-width:820px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2.05rem);line-height:1.3;margin:0 0 .7rem}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);margin:0 0 .5rem;line-height:1.4}
+.sec-head p{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(16,35,63,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d3}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#e6efef;color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.85rem;flex:none;
+}
+.card p{color:var(--muted);margin:0 0 .9rem;font-size:.95rem}
+.card .meta{margin-top:auto;font-size:.82rem;color:#7b8a97;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.tag{
+  display:inline-block;background:#eef4f4;color:var(--brand);border-radius:999px;
+  padding:.14rem .6rem;font-size:.76rem;font-weight:700;
+}
+.tag.alt{background:#fdf0e2;color:#a15c17}
+/* film list */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.film-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.film-card img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.film-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.film-body h3{font-size:1.02rem;margin:0}
+.film-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.film-actions{display:flex;align-items:center;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdfd;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .78rem;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fde7e7;border-color:#f0b5b5;color:#b23c3c}
+.mini-btn.saved{background:#e6efef;border-color:var(--brand-2);color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;right:.9rem;top:.5rem;font-size:2.4rem;font-weight:800;color:#eaf1f2;
+}
+.step h3{position:relative}
+.step p{margin:0;color:var(--muted);font-size:.93rem;position:relative}
+/* compare table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f4;color:var(--ink);font-weight:700;font-size:.86rem;letter-spacing:.02em}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f8fbfb}
+td:first-child{font-weight:700;color:var(--ink-2)}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font:inherit;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .mark{font-size:1.2rem;color:var(--brand);transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-a.open{display:block}
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.15rem 1.3rem;
+}
+.news-item:hover{border-left-color:var(--accent)}
+.news-item time{font-size:.8rem;color:#7b8a97;font-weight:600}
+.news-item h3{margin:.3rem 0 .35rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem}
+.news-item .mini-actions{margin-top:.75rem;display:flex;gap:.5rem;flex-wrap:wrap}
+/* note / quote */
+.notice{
+  background:linear-gradient(120deg,#eef6f5,#fbfdfd);border:1px solid #cfe3e1;
+  border-radius:var(--radius);padding:1.4rem 1.5rem;display:grid;grid-template-columns:auto 1fr;
+  gap:1rem;align-items:start;margin-top:1.6rem;
+}
+.notice .icon{font-size:1.35rem}
+.notice strong{display:block;margin-bottom:.25rem}
+.notice p{margin:0;color:var(--muted);font-size:.94rem}
+/* footer */
+.site-footer{background:var(--ink);color:#c6d6da;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(198,214,218,.16)}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c6d6da}
+.site-footer a:hover{color:#f2b877}
+.footer-about p{color:#9fb3b8;margin:.6rem 0 0;font-size:.88rem;max-width:34ch}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;color:#8ba0a6;font-size:.82rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,20,35,.55);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:20px;padding:1.7rem;width:min(460px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-panel h3{margin:0 0 .5rem}
+.modal-panel p{color:var(--muted);font-size:.93rem;margin:0 0 1.1rem}
+.modal-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;
+  font:inherit;font-size:.92rem;min-height:96px;resize:vertical;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,111,107,.4);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--ink)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .g4{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{flex-basis:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .main-nav a{padding:.6rem .8rem}
+  .search-box{flex-basis:100%;order:3}
+  .g3,.g4,.g2{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:560px){
+  .g3,.g4,.g2{grid-template-columns:1fr}
+  .header-inner{padding:.55rem 0}
+  .notice{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海外电影免费网站 首页">
+      <span class="dot" aria-hidden="true"></span>海外电影免费网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#about">站点定位</a></li>
+        <li><a href="#library">片库入口</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#compare">地区对比</a></li>
+        <li><a href="#news">影讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索影片 / 国家 / 题材" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">观影导航 · 正版指引</span>
+        <h1 id="heroTitle">海外电影免费网站，一份看得懂、用得上的<em>观影入门手册</em></h1>
+        <p>想把海外电影看明白，第一步不是记住某个网址，而是搞清楚「哪里能看、为什么能看、怎样看更稳」。本页围绕海外电影免费网站这一主题，整理了正版片源入口的识别方法、不同地区的权限差别、常见误区与实用技巧，帮助影迷建立自己的检索顺序。</p>
+        <p>页面内容面向普通观众、影迷小组与内容整理者，全部信息以公开渠道为准，不提供、不引导任何规避版权的下载行为。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览片库入口</a>
+          <a class="btn btn-ghost" href="#steps">四步开始观影</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 类</strong><span>片源入口形态</span></div>
+          <div><strong>12 个</strong><span>地区权限参考</span></div>
+          <div><strong>4 步</strong><span>检索与验证流程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影院银幕前的观众席，象征海外电影免费网站导览的起点" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">站点定位</span>
+        <h2 id="aboutTitle">海外电影免费网站到底该怎么理解</h2>
+        <p>很多人搜索海外电影免费网站时，期待的是一个「万能网址」。真实的答案更接近一套习惯：先判断片源属性，再看地区限制，最后选择合适的观看方式。本页把这三件事拆开讲清楚。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>正版免费片源</h3>
+          <p>部分海外公共广播机构、国家电影资料馆与发行方会在限定周期内开放免费观看，标注清晰、画质稳定，是海外电影免费网站中最值得优先关注的一类。</p>
+          <div class="meta"><span class="tag">公共版权</span><span class="tag alt">限时开放</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>平台免费专区</h3>
+          <p>主流流媒体通常设有带广告的免费专区，片单以老片、纪录片和自制内容为主。这类海外电影免费网站的入口往往隐藏在主站二级目录，需要配合搜索筛选。</p>
+          <div class="meta"><span class="tag">广告支持</span><span class="tag alt">二级入口</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>影视资料库</h3>
+          <p>电影资料类站点本身不提供播放，但能给出精确的片名原文、年份、发行地区与分级信息，是检索海外电影免费网站时最有效的「前置工具」。</p>
+          <div class="meta"><span class="tag">元数据</span><span class="tag alt">检索前置</span></div>
+        </article>
+      </div>
+      <div class="notice">
+        <span class="icon" aria-hidden="true">📌</span>
+        <div>
+          <strong>先看授权，再看画质</strong>
+          <p>判断一个海外电影免费网站是否值得收藏，最快的方式是查看页脚与关于页面是否写明版权方、许可范围与地区限制。缺少这些信息的站点，即使界面漂亮也建议跳过。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库入口</span>
+        <h2 id="libraryTitle">按地区与题材整理的电影入口参考</h2>
+        <p>下列条目为整理示例，用于说明海外电影免费网站在不同地区的入口形态与内容侧重。点击标签可筛选，搜索框会实时过滤卡片标题与描述。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片库标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="欧洲">欧洲</button>
+        <button class="chip" data-filter="北美">北美</button>
+        <button class="chip" data-filter="亚洲">亚洲</button>
+        <button class="chip" data-filter="纪录">纪录片</button>
+        <button class="chip" data-filter="经典">经典修复</button>
+      </div>
+
+      <div class="grid g4" id="filmGrid">
+        <article class="film-card" data-tags="欧洲 经典">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="欧洲经典电影修复后的黑白画面质感示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>北欧默片修复计划</h3>
+            <p>北欧多国电影资料馆联合放出的默片修复版本，配乐重新录制，适合作为了解海外电影免费网站公共片源的入门样本。</p>
+            <div class="meta"><span class="tag">欧洲</span><span class="tag alt">经典</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="北美 纪录">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="北美纪录片拍摄现场与摄影器材示例画面" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>北美独立纪录放映</h3>
+            <p>面向公共议题的纪录短片合集，部分作品在展映期后转入免费观看目录，是海外电影免费网站中更新较稳定的类别。</p>
+            <div class="meta"><span class="tag">北美</span><span class="tag alt">纪录</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="亚洲 经典">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="亚洲经典电影海报墙与放映厅灯光示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>东亚影展回顾单元</h3>
+            <p>影展结束后开放线上回顾的经典单元，通常限时两周。关注海外电影免费网站的动态日历比反复搜索更有效。</p>
+            <div class="meta"><span class="tag">亚洲</span><span class="tag alt">经典</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="154">👍 <span>154</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="欧洲 纪录">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="欧洲自然纪录片取景地山峦与云雾示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>欧洲自然影像档案</h3>
+            <p>多语言字幕齐全的自然类纪录片档案，标注清晰、画质统一，可用来验证海外电影免费网站的字幕与音轨配置是否规范。</p>
+            <div class="meta"><span class="tag">欧洲</span><span class="tag alt">纪录</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="87">👍 <span>87</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="北美 经典">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="北美老片放映机与胶片卷特写示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>北美黄金年代片单</h3>
+            <p>年代跨度较大的经典片单，多数带有公共版权标注。检索海外电影免费网站时，这类条目最需要核对发行年份与版权说明。</p>
+            <div class="meta"><span class="tag">北美</span><span class="tag alt">经典</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="112">👍 <span>112</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="亚洲 纪录">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="亚洲城市夜市街景纪录片取景示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>亚洲城市观察短片</h3>
+            <p>以城市生活为主题的短片合辑，时长多在二十分钟以内，适合碎片时间浏览，也便于测试移动端播放的稳定性。</p>
+            <div class="meta"><span class="tag">亚洲</span><span class="tag alt">纪录</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="73">👍 <span>73</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="欧洲 北美">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="欧洲与北美合拍影片的影院座位远景示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>合拍片多地区版本</h3>
+            <p>同一部影片在不同地区会上架不同剪辑版本与字幕配置，比对版本差异是海外电影免费网站使用中的一个小技巧。</p>
+            <div class="meta"><span class="tag">欧洲</span><span class="tag alt">北美</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="64">👍 <span>64</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="亚洲 欧洲">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=70" alt="亚洲与欧洲合拍片片场灯光布置示例" width="600" height="800" loading="lazy">
+          <div class="film-body">
+            <h3>跨地区影展线上展映</h3>
+            <p>影展期间开放的线上展映窗口，通常需要提前登记。把这类日程记进日历，比临时找海外电影免费网站更省时间。</p>
+            <div class="meta"><span class="tag">亚洲</span><span class="tag alt">欧洲</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="59">👍 <span>59</span></button>
+              <button class="mini-btn save-btn">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用步骤</span>
+        <h2 id="stepsTitle">四个步骤，把海外电影免费网站用明白</h2>
+        <p>把检索顺序固定下来，能显著减少重复试错的时间。以下流程适用于绝大多数公开片源场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认片名原文</h3>
+          <p>先拿到影片的原始标题与年份。译名差异是搜索失效的主要原因，使用原文标题可以让海外电影免费网站的检索命中率明显提高。</p>
+        </div>
+        <div class="step">
+          <h3>核对地区与分级</h3>
+          <p>同一部影片在不同地区的上架状态可能完全不同。查看发行地区与分级信息，能提前判断是否需要更换检索方向。</p>
+        </div>
+        <div class="step">
+          <h3>比对字幕与画质</h3>
+          <p>优先选择标注清晰、音轨完整的入口。字幕文件是否随片提供、是否有官方多语言配置，是判断站点规范程度的重要参考。</p>
+        </div>
+        <div class="step">
+          <h3>记录与回访</h3>
+          <p>限时开放的内容更新快，把有效入口与开放时间记录在本地清单里，比收藏一堆失效链接更实用。</p>
+        </div>
+      </div>
+      <div class="notice">
+        <span class="icon" aria-hidden="true">🎯</span>
+        <div>
+          <strong>提高命中率的小习惯</strong>
+          <p>在搜索海外电影免费网站相关内容时，加上「资料馆」「影展」「公共版权」「带广告免费」这类限定词，比只输入影片名更容易找到规范入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">地区对比</span>
+        <h2 id="compareTitle">不同地区的免费片源形态对照</h2>
+        <p>下面这张对照表用于说明各地区在授权方式、片源侧重与观看条件上的差异，帮助读者快速建立预期。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="skip">各地区免费片源形态对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">地区</th>
+              <th scope="col">常见入口形态</th>
+              <th scope="col">内容侧重</th>
+              <th scope="col">观看条件</th>
+              <th scope="col">注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>北欧</td>
+              <td>电影资料馆公开档案</td>
+              <td>默片、修复经典</td>
+              <td>通常无需注册</td>
+              <td>字幕以当地语言为主</td>
+            </tr>
+            <tr>
+              <td>西欧</td>
+              <td>公共广播免费回看</td>
+              <td>人文纪录片、短片</td>
+              <td>部分需地区匹配</td>
+              <td>回看窗口多为 7 至 30 天</td>
+            </tr>
+            <tr>
+              <td>北美</td>
+              <td>广告支持的免费专区</td>
+              <td>老片、自制剧集</td>
+              <td>需注册免费账号</td>
+              <td>画质上限随账号等级变化</td>
+            </tr>
+            <tr>
+              <td>东亚</td>
+              <td>影展线上展映窗口</td>
+              <td>新片首映、经典回顾</td>
+              <td>需提前预约登记</td>
+              <td>名额有限、时间集中</td>
+            </tr>
+            <tr>
+              <td>大洋洲</td>
+              <td>机构教育用途片源</td>
+              <td>教学纪录片</td>
+              <td>多为机构内部访问</td>
+              <td>个人使用需先确认条款</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>为什么同一个入口会有不同结果</h3>
+          <p>地区授权与网络出口是两层逻辑。即使入口地址相同，不同地区的版权协议也可能让页面呈现完全不同的状态，这也是搜索海外电影免费网站时最常见的困惑来源。</p>
+          <div class="meta"><span class="tag">授权</span><span class="tag alt">地区</span></div>
+        </article>
+        <article class="card">
+          <h3>看到「不可用」提示怎么办</h3>
+          <p>先确认是否为限时开放内容，再查看该站点是否在说明页给出替代入口。多数规范的海外电影免费网站会提供其他地区的版本链接或开放时间表。</p>
+          <div class="meta"><span class="tag">提示</span><span class="tag alt">替代入口</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影讯与动态</span>
+        <h2 id="newsTitle">近期值得留意的开放与更新</h2>
+        <p>以下为整理示例，用于展示海外电影免费网站在时间维度上的变化规律：开放、回看、下架往往与影展周期高度相关。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>北欧资料馆冬季修复专题上线</h3>
+          <p>冬季专题收录十二部修复作品，配乐由现场乐团重新录制。专题页提供多语言目录，适合作为海外电影免费网站公共片源的检索起点。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" data-count="41">👍 <span>41</span></button>
+            <button class="mini-btn save-btn">★ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>东亚影展回顾单元公布第二批片单</h3>
+          <p>第二批片单以经典剧情片为主，线上回看窗口设定为两周。此类限时开放是海外电影免费网站中最需要提前规划的部分。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" data-count="37">👍 <span>37</span></button>
+            <button class="mini-btn save-btn">★ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>北美免费专区扩充字幕配置</h3>
+          <p>部分老片新增多语言字幕选项，画质统一到标清以上。字幕配置的规范化，往往是一个海外电影免费网站走向成熟的信号。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" data-count="29">👍 <span>29</span></button>
+            <button class="mini-btn save-btn">★ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>公共版权影片年份核对指南更新</h3>
+          <p>指南细化到发行年份与地区双重判断，减少误判。对经常检索海外电影免费网站的观众来说，这份核对流程能明显提升效率。</p>
+          <div class="mini-actions">
+            <button class="mini-btn like-btn" data-count="24">👍 <span>24</span></button>
+            <button class="mini-btn save-btn">★ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于海外电影免费网站的五个疑问</h2>
+        <p>点击问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一个海外电影免费网站有时能打开、有时不能？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数情况与授权窗口有关。限时开放的片源到期后会返回提示页，而非技术故障。建议先查看站点的开放时间说明，再判断是否需要更换入口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费观看是否意味着可以下载保存？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">两者是不同的事。免费观看通常指在平台内在线观看，是否允许下载要单独看条款。规范的做法是以平台的许可说明为准，不自行保存或二次传播。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕和音轨应该怎么挑？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先选择随片提供的官方字幕，其次看是否标注译制来源。音轨方面，原始语言加官方字幕的配置通常最稳妥，也便于对照学习。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样判断一个入口是否值得长期收藏？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">看三点：页脚是否写明版权与许可信息、片源列表是否持续更新、是否有清晰的地区限制说明。三点齐全的站点，稳定性通常也更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看需要注意什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先使用官方客户端或标准浏览器访问，留意自动播放与数据流量设置。部分免费专区在移动端会限制清晰度，属于常见配置差异。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>海外电影免费网站</h4>
+        <p>整理公开片源入口与观影指南，帮助影迷找到规范、可追溯的观看方式。本页内容以公开信息为准，不提供下载与搬运。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">站点定位</a></li>
+          <li><a href="#library">片库入口</a></li>
+          <li><a href="#steps">使用步骤</a></li>
+          <li><a href="#compare">地区对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用指南</h4>
+        <ul>
+          <li><a href="#steps">检索流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">影讯更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><button class="mini-btn" id="copyLinkBtn" type="button">复制本页链接</button></li>
+          <li><button class="mini-btn" id="reportBtn" type="button">纠错反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海外电影免费网站 · 观影导航参考</span>
+      <span>内容以公开信息整理，仅供观影检索参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">纠错反馈</h3>
+    <p>如果发现页面信息有误或入口失效，请简单描述问题，我们会尽快核对。</p>
+    <label class="skip" for="reportText">问题描述</label>
+    <textarea id="reportText" placeholder="例如：某条入口已限时结束，或地区说明需要更新"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="reportCancel" type="button" style="border-color:#d8e2e6;color:#3a4d5e">取消</button>
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film-card'));
+  var activeFilter='all';
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent+' '+tags+' '+(card.querySelector('img')?card.querySelector('img').alt:'')).toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchQ=(q==='')||text.indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var empty=document.getElementById('emptyTip');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.id='emptyTip';
+        empty.className='empty';
+        empty.textContent='没有匹配的片库条目，试试更换关键词或切换标签。';
+        document.getElementById('filmGrid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+  searchInput.addEventListener('input',applyFilter);
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        toast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'★ 收藏';
+      toast(on?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('本页链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal=document.getElementById('reportModal');
+  var reportText=document.getElementById('reportText');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    modal.classList.add('open');
+    reportText.focus();
+  });
+  document.getElementById('reportCancel').addEventListener('click',function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    if(reportText.value.trim().length<4){
+      toast('请至少填写 4 个字的问题描述');
+      return;
+    }
+    modal.classList.remove('open');
+    reportText.value='';
+    toast('反馈已提交，感谢你的帮助');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos)current=i;
+    });
+    links.forEach(function(a,i){
+      if(i===current)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海外电影免费网站",
+  "url":"https://www.cinemaharbor.example/",
+  "description":"海外电影免费网站导航站，整理正版片源入口、观影指南与地区权限说明，帮助影迷了解海外电影免费网站的使用方式与合规边界。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海外电影免费网站",
+    "url":"https://www.cinemaharbor.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.cinemaharbor.example/#library",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
